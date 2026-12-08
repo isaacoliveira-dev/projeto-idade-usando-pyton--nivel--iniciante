@@ -36,7 +36,7 @@ O objetivo é transformar os primeiros conceitos estudados em sala de aula em um
 2. Clone o repositório:
 
 ```bash
-git clone https://github.com/isaacoliveirapizo89-bot/projeto-idade-usando-pyton--nivel--iniciante.git
+git clone https://github.com/isaacoliveira-dev/projeto-idade-usando-pyton--nivel--iniciante.git
 ```
 
 3. Entre na pasta do projeto.
